@@ -1,0 +1,11 @@
+{
+  "modelVersion": "5.0.0",
+  "license": "ISC",
+  "devDependencies": {
+  },
+  "name": "cet6zhentitong",
+  "description": "六级真题通 HarmonyOS 应用",
+  "repository": {},
+  "version": "1.0.0",
+  "dependencies": {}
+}

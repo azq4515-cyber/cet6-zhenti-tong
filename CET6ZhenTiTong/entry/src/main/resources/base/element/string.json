@@ -1,0 +1,20 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "六级真题通"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "大学英语六级真题练习与学习"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "六级真题通"
+    },
+    {
+      "name": "location_reason",
+      "value": "用于自动获取您当前所在城市，帮助筛选和展示本地化信息"
+    }
+  ]
+}

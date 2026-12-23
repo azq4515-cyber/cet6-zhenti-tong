@@ -1,0 +1,8 @@
+{
+  "license": "ISC",
+  "devDependencies": {},
+  "name": "entry",
+  "description": "六级真题通入口模块",
+  "version": "1.0.0",
+  "dependencies": {}
+}
